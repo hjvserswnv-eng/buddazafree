@@ -1,0 +1,243 @@
+body {
+  margin: 0;
+  background: #0a0a0f;
+  font-family: Arial, sans-serif;
+  color: white;
+}
+
+.header {
+  background: linear-gradient(to right, #ff0033, #6600ff);
+  padding: 16px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.header-buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.logo {
+  font-size: 26px;
+  font-weight: bold;
+  letter-spacing: 3px;
+}
+
+.auth-btn,
+.admin-main-btn {
+  background: rgba(0, 0, 0, 0.3);
+  color: white;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  padding: 8px 14px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.hidden {
+  display: none !important;
+}
+
+.player-container {
+  max-width: 900px;
+  margin: 20px auto;
+  background: #111;
+  padding: 15px;
+  border-radius: 12px;
+}
+
+#player {
+  width: 100%;
+  height: 420px;
+  border: none;
+  border-radius: 10px;
+}
+
+.like-btn {
+  margin-top: 10px;
+  background: #ffffff15;
+  border: 1px solid #ffffff30;
+  color: white;
+  padding: 10px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 15px;
+  transition: 0.2s;
+}
+
+.like-btn:hover {
+  background: #ffffff25;
+  transform: scale(1.03);
+}
+
+.section-title {
+  text-align: center;
+  margin-top: 30px;
+  font-size: 26px;
+}
+
+.movie-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+  padding: 20px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.movie {
+  background: #15151d;
+  border-radius: 12px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: 0.2s;
+  border: 1px solid #222;
+}
+
+.movie:hover {
+  transform: scale(1.05);
+  border-color: #ff0033;
+}
+
+.movie img {
+  width: 100%;
+  height: 130px;
+  object-fit: cover;
+}
+
+.movie-title {
+  padding: 10px;
+  font-size: 16px;
+  text-align: center;
+}
+
+.admin {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.8);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.admin-box {
+  background: #111;
+  padding: 20px;
+  border-radius: 12px;
+  width: 400px;
+}
+
+.admin-box input,
+.admin-box textarea {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 10px;
+  background: #222;
+  border: none;
+  color: white;
+  border-radius: 6px;
+}
+
+.admin-box button {
+  width: 100%;
+  padding: 10px;
+  background: #ff0033;
+  border: none;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.close-btn {
+  margin-top: 10px;
+  background: #444 !important;
+}
+
+.auth-modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.85);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 20;
+}
+
+.auth-box {
+  position: relative;
+  background: #111;
+  padding: 20px;
+  border-radius: 12px;
+  width: 360px;
+}
+
+.auth-tabs {
+  display: flex;
+  border-radius: 999px;
+  overflow: hidden;
+  border: 1px solid #333;
+  margin-bottom: 15px;
+}
+
+.auth-tab {
+  flex: 1;
+  padding: 8px;
+  background: #111;
+  color: #aaa;
+  border: none;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.auth-tab.active {
+  background: #ff0033;
+  color: white;
+}
+
+.auth-msg {
+  font-size: 12px;
+  margin-top: 6px;
+  min-height: 14px;
+}
+
+.auth-msg.ok {
+  color: #4caf50;
+}
+
+.auth-msg.err {
+  color: #ff5252;
+}
+
+.close-auth {
+  position: absolute;
+  top: 6px;
+  right: 8px;
+  background: transparent;
+  border: none;
+  color: #aaa;
+  font-size: 20px;
+  cursor: pointer;
+}
+/* Cały panel admina — pełny ekran + scroll */
+.admin {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.85);
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px 0;
+  overflow-y: auto; /* SCROLL DZIAŁA TU */
+  z-index: 9999;
+}
+
+/* Pudełko w środku */
+.admin-box {
+  background: #111;
+  padding: 20px;
+  border-radius: 12px;
+  width: 420px;
+  max-width: 90%;
+  margin: auto;
+}

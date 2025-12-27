@@ -1,0 +1,92 @@
+<div class="header">
+  <div class="logo">GOATVIDEO</div>
+
+  <div class="header-buttons">
+    <button id="auth-btn" class="auth-btn">Zaloguj / Zarejestruj</button>
+    <button id="logout-btn" class="auth-btn hidden">Wyloguj</button>
+    <button id="admin-btn" class="admin-main-btn hidden">Studio Admina</button>
+  </div>
+</div>
+
+<div class="player-container">
+  <iframe id="player" allowfullscreen allow="autoplay"></iframe>
+  <div class="player-info">
+    <h1 id="player-title"></h1>
+    <p id="player-desc"></p>
+
+    <button id="like-btn" class="like-btn">
+      👍 Polub (<span id="like-count">0</span>)
+    </button>
+  </div>
+</div>
+
+<h2 class="section-title">Twoje Filmy</h2>
+<div id="movie-grid" class="movie-grid"></div>
+
+<!-- ADMIN PANEL -->
+<div id="admin-panel" class="admin hidden">
+  <div class="admin-box">
+    <h2>Studio Admina</h2>
+
+    <form id="admin-form">
+      <label>ID filmu lub LINK z Google Drive</label>
+      <input id="film-id" required />
+
+      <label>Tytuł</label>
+      <input id="film-title" required />
+
+      <label>Opis</label>
+      <textarea id="film-desc"></textarea>
+
+      <label>Miniaturka (URL)</label>
+      <input id="film-thumb" />
+
+      <button type="submit">Zapisz</button>
+    </form>
+
+    <h3>Twoje filmy</h3>
+    <div id="admin-list"></div>
+
+    <button id="close-admin" class="close-btn">Zamknij studio</button>
+  </div>
+</div>
+
+<!-- AUTH MODAL -->
+<div id="auth-modal" class="auth-modal hidden">
+  <div class="auth-box">
+    <div class="auth-tabs">
+      <button id="login-tab" class="auth-tab active">Logowanie</button>
+      <button id="register-tab" class="auth-tab">Rejestracja</button>
+    </div>
+
+    <div id="login-view" class="auth-view">
+      <h2>Logowanie</h2>
+      <form id="login-form">
+        <label>Email</label>
+        <input id="login-email" type="email" required />
+
+        <label>Hasło</label>
+        <input id="login-password" type="password" required />
+
+        <button type="submit">Zaloguj</button>
+      </form>
+      <p id="login-msg" class="auth-msg"></p>
+    </div>
+
+    <div id="register-view" class="auth-view hidden">
+      <h2>Rejestracja</h2>
+      <form id="register-form">
+        <label>Email</label>
+        <input id="register-email" type="email" required />
+
+        <label>Hasło</label>
+        <input id="register-password" type="password" required />
+
+        <button type="submit">Zarejestruj</button>
+      </form>
+      <p id="register-msg" class="auth-msg"></p>
+    </div>
+
+    <button id="close-auth" class="close-auth">×</button>
+  </div>
+</div>
